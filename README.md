@@ -23,6 +23,18 @@
 
 ## 下载与安装
 
+### WorkBuddy
+
+1. [下载 team-email-workbuddy.zip](https://github.com/cheniOS/team-skills/raw/refs/heads/codex/workbuddy/downloads/team-email-workbuddy.zip)。
+2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，直接选择该 ZIP。[WorkBuddy 上传技能说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+3. 在新对话试用「使用团队邮件规范，给我一封 Issue Follow-up 英文邮件和对应的 CSV 附件模板」。
+
+ZIP 根目录含 `SKILL.md`，两类资源分别直接放在 `references/` 和 `templates/` 下。包内保留八类场景、八份 CSV、双语起草、评分和来信分析。Codex 界面配置和行为评估用例留在源码中。
+
+维护时用 Python 3.9 或更新版本运行 `python3 scripts/package-team-email-workbuddy.py`。脚本用现有 Skill 源文件生成 WorkBuddy ZIP，同时检查路径深度及包内链接。
+
+### Codex
+
 面向同事的完整说明：[在线查看安装和使用说明](docs/team-email-install-and-usage.md) · [下载 Markdown 文件](https://github.com/cheniOS/team-skills/raw/refs/heads/main/docs/team-email-install-and-usage.md)。包含安装指令、最新版安装包链接、8 类邮件模板提示词，以及邮件情绪与紧迫度评估的 3 种用法，可直接转发。
 
 1. [下载 team-email.zip](https://github.com/cheniOS/team-skills/raw/refs/heads/main/downloads/team-email.zip)。
