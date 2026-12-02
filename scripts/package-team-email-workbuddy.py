@@ -13,9 +13,9 @@ OUTPUT = ROOT / "downloads" / "team-email-workbuddy.zip"
 WORKBUDDY_METADATA = """\
 display_name: 中英项目邮件助手
 display_name_en: Bilingual Project Email Assistant
-description_zh: 英文项目邮件难写，海外来信不知道怎么回？用中文要点起草英文邮件，附中文核对稿。产品评审、开发联调、测试验收都有模板，也能从来信找出待办和回复重点。
-description_en: Struggling to write or reply to English project emails? Turn Chinese notes into an English draft with a Chinese version for review. Use templates for product reviews, API integration, and test sign-off. Find action items and key points to address in incoming emails.
-version: "1.0.1"
+description_zh: 英文邮件难写，海外来信不知道怎么回？用中文要点起草英文邮件，附中文核对稿。用 8 类模板处理需求评审、接口联调、测试验收和客诉跟进，也能从来信提炼待办和回复重点。适用于产品、后端开发、App 开发、测试、QA、设计、项目管理及客服等岗位。
+description_en: Struggling to write or reply to English emails? Turn Chinese notes into English drafts with a Chinese version for review. Use eight templates for requirements reviews, API integration, test sign-off, and customer issue follow-up. Identify action items and reply priorities in incoming emails. For product, backend and app development, testing, QA, design, project management, and customer support teams.
+version: "1.0.2"
 author: cheniOS
 """
 EVAL_SOURCE = "https://github.com/cheniOS/team-skills/blob/main/team-email/evals/cases.json"
