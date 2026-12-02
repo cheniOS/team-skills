@@ -27,7 +27,9 @@
 
 1. [下载 team-email-workbuddy.zip](https://github.com/cheniOS/team-skills/raw/refs/heads/codex/workbuddy/downloads/team-email-workbuddy.zip)。
 2. 在 WorkBuddy 打开「专家·技能·连接器 → 技能 → 添加技能 → 上传技能」，直接选择该 ZIP。[WorkBuddy 上传技能说明](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
-3. 在新对话试用「使用团队邮件规范，给我一封 Issue Follow-up 英文邮件和对应的 CSV 附件模板」。
+3. 在新对话试用「使用中英项目邮件助手，根据这些测试结果和日志摘要给海外团队写一封英文联调跟进邮件，附中文核对稿」。
+
+在 WorkBuddy 开放平台的「确认信息」页，市场展示名称和能力介绍来自 ZIP 内 `SKILL.md` 的 `display_name` 和 `description_zh`。发布时可在「头像」栏上传 [512 × 512 PNG 图标](https://github.com/cheniOS/team-skills/raw/refs/heads/codex/workbuddy/downloads/team-email-workbuddy-icon.png)。
 
 ZIP 根目录含 `SKILL.md`，两类资源分别直接放在 `references/` 和 `templates/` 下。包内保留八类场景、八份 CSV、双语起草、评分和来信分析。Codex 界面配置和行为评估用例留在源码中。
 

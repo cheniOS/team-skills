@@ -11,11 +11,11 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "team-email"
 OUTPUT = ROOT / "downloads" / "team-email-workbuddy.zip"
 WORKBUDDY_METADATA = """\
-display_name: 团队邮件规范
-display_name_en: Team Email
-description_zh: 起草、审查和改写商务邮件，分析来信语气与紧迫度，提供八类邮件模板和附件示例。
-description_en: Draft and review business emails, assess incoming tone and urgency, and use eight communication templates with CSV samples.
-version: "1.0.0"
+display_name: 中英项目邮件助手
+display_name_en: Bilingual Project Email Assistant
+description_zh: 英文项目邮件难写，海外来信不知道怎么回？用中文要点起草英文邮件，附中文核对稿。产品评审、开发联调、测试验收都有模板，也能从来信找出待办和回复重点。
+description_en: Struggling to write or reply to English project emails? Turn Chinese notes into an English draft with a Chinese version for review. Use templates for product reviews, API integration, and test sign-off. Find action items and key points to address in incoming emails.
+version: "1.0.1"
 author: cheniOS
 """
 EVAL_SOURCE = "https://github.com/cheniOS/team-skills/blob/main/team-email/evals/cases.json"
